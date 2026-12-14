@@ -8,7 +8,7 @@
     "url": "https://github.com/impire-io"
   },
   "homepage": "https://github.com/impire-io/hits",
-  "repository": "https://github.com/impire-io/impire-marketplace",
+  "repository": "https://github.com/impire-io/impire-claude-marketplace",
   "license": "LicenseRef-Sustainable-Use-1.0",
   "keywords": ["hits", "issue-tracking", "nats", "mcp", "cli"]
 }
