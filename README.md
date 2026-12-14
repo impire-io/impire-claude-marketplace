@@ -1,4 +1,4 @@
-# impire-marketplace
+# impire-claude-marketplace
 
 Agent skills and plugins for Impire products. The root is the marketplace; each product's plugin lives under `plugins/<name>/`. Skills follow the open [Agent Skills](https://agentskills.io) standard — self-contained `plugins/<plugin>/skills/<name>/SKILL.md` folders — and the repo doubles as a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces), so one repo serves every agent.
 
@@ -7,13 +7,13 @@ Agent skills and plugins for Impire products. The root is the marketplace; each 
 **Any agent** (Claude Code, Codex, Cursor, Gemini CLI, and [70+ others](https://github.com/vercel-labs/skills)):
 
 ```
-npx skills add impire-io/impire-marketplace
+npx skills add impire-io/impire-claude-marketplace
 ```
 
 This installs the skills only — `skills.sh.json` names every skill directory, so `--skill impire-agents` or `--skill hits-cli` picks one. The full plugins — the hits MCP server and slash commands included — are Claude Code's format:
 
 ```
-/plugin marketplace add impire-io/impire-marketplace
+/plugin marketplace add impire-io/impire-claude-marketplace
 /plugin install impire@impire
 /plugin install hits@impire
 ```

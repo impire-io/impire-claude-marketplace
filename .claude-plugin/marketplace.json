@@ -13,7 +13,7 @@
       "description": "Operate HITS — headless, agent-native issue tracking — through the hits-mcp tool surface, lifecycle slash commands, and the hits-cli skill.",
       "version": "0.10.0",
       "homepage": "https://github.com/impire-io/hits",
-      "repository": "https://github.com/impire-io/impire-marketplace",
+      "repository": "https://github.com/impire-io/impire-claude-marketplace",
       "license": "LicenseRef-Sustainable-Use-1.0",
       "keywords": [
         "hits",
@@ -30,7 +30,7 @@
       "description": "Build on the Impire platform — add and operate agents in a workspace through the impire-agents skill.",
       "version": "0.1.0",
       "homepage": "https://console.impire.io",
-      "repository": "https://github.com/impire-io/impire-marketplace",
+      "repository": "https://github.com/impire-io/impire-claude-marketplace",
       "license": "LicenseRef-Sustainable-Use-1.0",
       "keywords": [
         "impire",
